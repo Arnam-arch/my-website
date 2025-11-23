@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile - EventHub</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">EventHub</div>
+    <nav>
+      <a href="index.html">Events</a>
+      <a href="dashboard.html">Dashboard</a>
+      <button id="signoutBtn" class="btn ghost">Sign Out</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="profile">
+      <img src="/mnt/data/web4.jpg" alt="avatar" class="avatar">
+      <h2 id="profileName">User</h2>
+      <p id="profileEmail">email@example.com</p>
+      <div class="profile-stats">
+        <div><strong id="registeredCount">0</strong><small>Events Registered</small></div>
+        <div><strong id="reviewsCount">0</strong><small>Reviews Given</small></div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <h3>My Reviews</h3>
+      <div id="reviewsList" class="card">No reviews yet.</div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
